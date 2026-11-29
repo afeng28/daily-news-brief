@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/fcc-orders-california-to-stop-enforcing-phone-service-rules-against-att/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/20/us-ai-trump-data-centers-overseas",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/11/military-lacks-munitions-plan/417390/",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill",
-    "date": "2026-11-21"
-  },
-  {
     "url": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html",
     "date": "2026-11-22"
   },
@@ -326,5 +286,45 @@
   {
     "url": "https://thehill.com/policy/technology/6245761-sarah-wynn-williams-meta-gag-order/",
     "date": "2026-11-28"
+  },
+  {
+    "url": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.axios.com/2026/11/28/congress-sexual-misconduct-house-ethics",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "date": "2026-11-29"
   }
 ]

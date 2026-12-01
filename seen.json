@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/11/23/world/asia/china-us-nuclear-ai.html",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://warontherocks.com/the-double-alignment-problem-civil-military-relations-in-the-age-of-artificial-intelligence/",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/23/jay-clayton-acting-national-cyber-director",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-23"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-    "date": "2026-11-23"
-  },
-  {
     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
     "date": "2026-11-24"
   },
@@ -326,5 +286,45 @@
   {
     "url": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
     "date": "2026-11-30"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/01/china-pla-submarines-uuvs-indopacific",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+    "date": "2026-12-01"
   }
 ]

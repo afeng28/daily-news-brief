@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://thehill.com/policy/international/6245089-zelensky-calls-for-us-peace-progress/",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/11/26/us/iowa-lead-ammunition-stockpile-history.html",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-27"
-  },
-  {
     "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
     "date": "2026-11-28"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://www.govexec.com/management/2026/12/huds-expedited-takeover-former-nsf-hq-unclear-cost-savings-gao-says/417553/",
     "date": "2026-12-04"
+  },
+  {
+    "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/?utm_source=rss&utm_medium=rss&utm_campaign=cbp-demands-dna-sample-immigration-enforcement",
+    "date": "2026-12-05"
   }
 ]

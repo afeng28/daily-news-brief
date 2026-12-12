@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://therecord.media/ransomware-united-kingdom-ban",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&utm_medium=rss&utm_campaign=ai-needs-accountability-architecture",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-    "date": "2026-12-04"
-  },
-  {
-    "url": "https://www.govexec.com/management/2026/12/huds-expedited-takeover-former-nsf-hq-unclear-cost-savings-gao-says/417553/",
-    "date": "2026-12-04"
-  },
-  {
     "url": "https://therecord.media/artificial-intelligence-doj-regulation",
     "date": "2026-12-05"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://www.washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai/",
     "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+    "date": "2026-12-12"
   }
 ]

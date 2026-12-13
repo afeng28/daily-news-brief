@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://therecord.media/artificial-intelligence-doj-regulation",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/?utm_source=rss&utm_medium=rss&utm_campaign=cbp-demands-dna-sample-immigration-enforcement",
-    "date": "2026-12-05"
-  },
-  {
     "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
     "date": "2026-12-06"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
     "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://thehill.com/policy/technology/6276943-bill-gates-weekly-cyberattacks-nightmare-scenario/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.washingtonpost.com/health/2026/12/12/inside-self-driving-labs-racing-discover-new-materials/",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/12/why-government-shutdowns-keep-happening",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "date": "2026-12-13"
   }
 ]

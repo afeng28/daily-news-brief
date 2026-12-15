@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/",
-    "date": "2026-12-07"
-  },
-  {
     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "date": "2026-12-08"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
     "date": "2026-12-14"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.govexec.com/technology/2026/12/federal-cybersecurity-tools-96-agencies-adequate-testing-watchdog/417773/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
+    "date": "2026-12-15"
   }
 ]

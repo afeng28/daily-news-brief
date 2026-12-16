@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.govexec.com/technology/2026/12/patent-office-ai-tools-automate-patent-publications/417598/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/",
-    "date": "2026-12-08"
-  },
-  {
-    "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
-    "date": "2026-12-08"
-  },
-  {
     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
     "date": "2026-12-09"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
     "date": "2026-12-15"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+    "date": "2026-12-16"
   }
 ]

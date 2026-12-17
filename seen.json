@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://therecord.media/uk-national-cyber-action-plan",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/state-dept-probes-hack-unclassified-diplomat-payment-system/417632/",
-    "date": "2026-12-09"
-  },
-  {
-    "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-    "date": "2026-12-09"
-  },
-  {
     "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
     "date": "2026-12-10"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
     "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+    "date": "2026-12-17"
+  },
+  {
+    "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+    "date": "2026-12-17"
   }
 ]

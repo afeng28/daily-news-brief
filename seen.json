@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai/",
-    "date": "2026-12-11"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "date": "2026-12-12"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "date": "2026-12-18"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+    "date": "2026-12-19"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
+    "date": "2026-12-19"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.govexec.com/technology/2026/12/federal-cybersecurity-tools-96-agencies-adequate-testing-watchdog/417773/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
-    "date": "2026-12-15"
-  },
-  {
-    "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
-    "date": "2026-12-15"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "date": "2026-12-16"
   },
@@ -318,5 +278,45 @@
   {
     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
     "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
+    "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+    "date": "2026-12-23"
   }
 ]

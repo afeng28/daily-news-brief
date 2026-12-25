@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-    "date": "2026-12-16"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
-    "date": "2026-12-17"
-  },
-  {
     "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
     "date": "2026-12-18"
   },
@@ -318,5 +238,45 @@
   {
     "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
     "date": "2026-12-23"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "date": "2026-12-25"
   }
 ]

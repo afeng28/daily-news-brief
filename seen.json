@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
-    "date": "2026-12-19"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
-    "date": "2026-12-19"
-  },
-  {
     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
     "date": "2026-12-20"
   },
@@ -278,5 +238,45 @@
   {
     "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
     "date": "2026-12-26"
+  },
+  {
+    "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://thehill.com/opinion/technology/6301644-ai-cyberattack-threat-2027/",
+    "date": "2026-12-27"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://thehill.com/policy/defense/6292945-military-draft-automatic-registration-information/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "date": "2026-12-20"
-  },
-  {
-    "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
-    "date": "2026-12-20"
-  },
-  {
     "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
     "date": "2026-12-21"
   },
@@ -278,5 +238,45 @@
   {
     "url": "https://thehill.com/opinion/technology/6301644-ai-cyberattack-threat-2027/",
     "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "date": "2026-12-28"
   }
 ]

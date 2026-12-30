@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.justsecurity.org/179889/cant-root-out-waste-neutering-watchdog/?utm_source=rss&utm_medium=rss&utm_campaign=cant-root-out-waste-neutering-watchdog",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.govexec.com/technology/2026/12/senate-leaves-national-cyber-director-unconfirmed/417938/",
-    "date": "2026-12-22"
-  },
-  {
-    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-    "date": "2026-12-22"
-  },
-  {
     "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
     "date": "2026-12-23"
   },
@@ -278,5 +238,45 @@
   {
     "url": "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
     "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://therecord.media/starlink-hack-vienna-students",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://therecord.media/google-gemini-cyberattack-ai",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://thehill.com/policy/technology/6307099-meta-executive-alexandr-wang-ai-comments/",
+    "date": "2026-12-30"
+  },
+  {
+    "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+    "date": "2026-12-30"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
-    "date": "2026-12-23"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-    "date": "2026-12-23"
-  },
-  {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
     "date": "2026-12-25"
   },
@@ -278,5 +238,45 @@
   {
     "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
     "date": "2026-12-30"
+  },
+  {
+    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
+    "date": "2026-12-31"
+  },
+  {
+    "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+    "date": "2026-12-31"
   }
 ]
